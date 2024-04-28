@@ -41,7 +41,7 @@ Sets the frame refresh rate upper limit.
 
 ***
 
-### regenerateWindow
+## regenerateWindow
 ```
 spark:regenerateWindow()
 ```
