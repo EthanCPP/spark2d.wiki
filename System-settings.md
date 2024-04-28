@@ -1,1 +1,5 @@
-## yhttps://github.com/EthanCPP/spark2d/wiki/_new
+# Window settings
+
+> :warning: After making a change to the window you must run the `spark:regenerateWindow()` function to apply the changes.
+
+## setWindowSize
