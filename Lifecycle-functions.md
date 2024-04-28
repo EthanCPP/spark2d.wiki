@@ -66,7 +66,7 @@ end
 
 * `Number` button (the button code for the button that was pressed)
 
-> The button code is often compared an enumerator. (See this page for a list)[Mouse#enumerators]
+> The button code is often compared an [enumerator](Mouse#enumerators).
 
 ***
 
@@ -83,6 +83,8 @@ end
 
 * `Number` button (the button code for the button that was released)
 
+> The button code is often compared an [enumerator](Mouse#enumerators).
+
 ***
 
 ### mousewheelmoved
@@ -97,6 +99,8 @@ end
 **Arguments**
 
 * `Number` direction (the direction the wheel was moved)
+
+> The direction code is often compared an [enumerator](Mouse#enumerators).
 
 ***
 
