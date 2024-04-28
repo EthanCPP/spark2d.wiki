@@ -19,3 +19,8 @@ spark.mouse.y
 * `middle`
 * `x1`
 * `x2`
+
+### spark.mouse.wheel
+
+* `up`
+* `down`
