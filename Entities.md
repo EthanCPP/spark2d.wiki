@@ -105,6 +105,18 @@ entity:getSpriteComponent(key)
 
 * `String` key (unique indentifier)
 
+### Transforms
+
+You can apply local transforms to a sprite component. These will be compounded against the parent entity's transform. You could also refer to these transforms as offsets.
+
+**Example**
+
+```
+spriteComponent.x = 30
+spriteComponent.y = -10
+spriteComponent.rotation = 5
+```
+
 ***
 
 ## Scripts
