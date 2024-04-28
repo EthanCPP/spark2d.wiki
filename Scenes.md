@@ -1,0 +1,28 @@
+# Scenes
+
+We can structure our game into a scene - there must always be a scene running: we will not be able to draw anything onto the screen without one.
+
+## Creating a scene
+
+**Example**
+```
+local scene = Scene.new("level1")
+```
+
+**Arguments**
+
+The scene instantiator takes 1 argument.
+
+* `String` name (unique)
+
+***
+
+## Running a scene
+
+> Always remember to start your scene otherwise nothing will appear on the sceen.
+
+```
+scene:start()
+```
+
+> :bulb: We can run this function on any scene to switch to that scene.
