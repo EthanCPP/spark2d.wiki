@@ -34,6 +34,8 @@ end
 
 * `Number` code (the keycode for the key that was pressed)
 
+> The keycode is often compared an [enumerator](Keyboard#enumerators).
+
 ***
 
 ### keyreleased
