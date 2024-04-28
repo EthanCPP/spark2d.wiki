@@ -1,4 +1,4 @@
-# Delta Time
+## Delta Time
 ```
 spark.time.delta
 ```
@@ -25,7 +25,7 @@ end
 
 ***
 
-# Wait
+## Wait
 ```
 spark.time:wait(coroutine, time)
 ```
