@@ -1,10 +1,16 @@
 Welcome to the spark2d wiki!
 
 ## Table of contents
+### System and utility
 1. [System settings](System-settings)
-2. [Scenes](Scenes)
-3. [Entities](Entities)
-4. [Lifecycle functions](Lifecycle-functions)
-5. [Timekeeping](Timekeeping)
-6. [Keyboard](Keyboard)
-7. [Mouse](Mouse)
+2. [Lifecycle functions](Lifecycle-functions)
+3. [Timekeeping](Timekeeping)
+
+### Rendering
+1. [Scenes](Scenes)
+2. [Entities](Entities)
+
+### Input
+1. [Keyboard](Keyboard)
+2. [Mouse](Mouse)
+ 
