@@ -60,6 +60,20 @@ player.rotation = 45
 
 ***
 
+## Retrieving an entity
+
+You can retrieve an entity from a scene to modify directly or store for later.
+
+```
+scene:getEntity(name)
+```
+
+**Arguments**
+
+* `String` name (unique identifier)
+
+***
+
 ## Sprite components
 
 ### addSpriteComponent 
