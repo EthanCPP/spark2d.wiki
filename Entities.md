@@ -1,0 +1,110 @@
+## Creating an entity
+
+There are two ways we can create an entity. One method is to create it directly from a scene variable, and another is using a scene name (if we do not have the variable to hand.)
+
+### Directly on the scene
+
+```
+local entity = scene:createEntity(name)
+```
+
+**Arguments**
+
+* `String` name (unique key identifier)
+
+
+### Using a scene name
+
+```
+local entity = Entity.new(sceneName, name)
+```
+
+**Arguments**
+
+* `String` scene name (unique key identifier)
+* `String` name (unique key identifier)
+
+***
+
+## Props
+
+You can create and manage props within your entities. 
+
+> ⚠️ Your props can only be of type `String`, `Number`, or `Bool`. Tables are not currently accepted in props.
+
+
+**Example**
+
+```
+local player = scene:createEntity("player")
+player.props.health = 100
+player.props.armour = 100
+```
+
+***
+
+## Transform
+
+You can directly modify an entity's position and rotation.
+
+**Example**
+
+```
+-- Modify the player's position
+player.x = 50
+player.y = 120
+
+-- Modify the player's rotation (in degrees clockwise)
+player.rotation = 45
+```
+
+***
+
+## Sprite components
+
+### addSpriteComponent 
+
+In order to apply a sprite to an entity (and therefore render it to the screen) we must instantiate and attach a `SpriteComponent`. 
+
+> :bulb: You can attach as many sprite components as you want to an entity, each with their own local transforms!
+
+```
+entity:addSpriteComponent(key, file)
+```
+
+Adds a new sprite component to the entity.
+
+**Arguments**
+
+* `String` key (unique identifier)
+* `String` path (to the sprite image relative to the `data/` folder)
+
+### getSpriteComponent
+
+You can retrieve a specific sprite component from an entity and modify it directly (or store it for future use)
+
+```
+entity:getSpriteComponent(key)
+```
+
+**Arguments**
+
+* `String` key (unique indentifier)
+
+***
+
+## Scripts
+
+You can attach as many scripts as you want onto an entity.
+
+```
+entity:addScript(path)
+```
+
+**Arguments**
+
+* `String` path (script path relative to the `data/` directory)
+
+> ⚠️ Don't forget to include the `.lua` file extension in the script path.
+
+> The script will not be run until the current script has finished processing (excluding any coroutines).
