@@ -66,6 +66,8 @@ end
 
 * `Number` button (the button code for the button that was pressed)
 
+> The button code is often compared an enumerator. (See this page for a list)[Mouse#enumerators]
+
 ***
 
 ### mouseup
