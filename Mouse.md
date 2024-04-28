@@ -1,1 +1,1 @@
-> 💡 For the lifecycle functions to do with the mouse, see [this](Lifecycle functions)
+> 💡 For the lifecycle functions to do with the mouse, see [this](Lifecycle-functions)
