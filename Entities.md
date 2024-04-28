@@ -109,6 +109,8 @@ entity:getSpriteComponent(key)
 
 ## Scripts
 
+### addScript
+
 You can attach as many scripts as you want onto an entity.
 
 ```
@@ -122,3 +124,11 @@ entity:addScript(path)
 > ⚠️ Don't forget to include the `.lua` file extension in the script path.
 
 > The script will not be run until the current script has finished processing (excluding any coroutines).
+
+### entity
+
+Within an entity's script file you can retrieve the current entity that it is attached to.
+
+```
+spark:entity()
+```
