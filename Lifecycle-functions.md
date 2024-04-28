@@ -96,3 +96,18 @@ end
 
 * `Number` direction (the direction the wheel was moved)
 
+***
+
+### mousemoved
+
+Called on mouse move.
+
+```
+function spark:mousemoved(x, y)
+end
+```
+
+**Arguments**
+
+* `Number` x (mouse position x)
+* `Number` y (mouse position y)
