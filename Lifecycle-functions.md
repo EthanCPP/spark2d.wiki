@@ -49,6 +49,8 @@ end
 
 * `Number` code (the keycode for the key that was released)
 
+> The keycode is often compared an [enumerator](Keyboard#enumerators).
+
 ***
 
 ## Mouse
