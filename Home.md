@@ -2,9 +2,10 @@ Welcome to the spark2d wiki!
 
 ## Table of contents
 ### System and utility
-1. [System settings](System-settings)
-2. [Lifecycle functions](Lifecycle-functions)
-3. [Timekeeping](Timekeeping)
+1. [Config file](Config-file)
+2. [System settings](System-settings)
+3. [Lifecycle functions](Lifecycle-functions)
+4. [Timekeeping](Timekeeping)
 
 ### Rendering
 1. [Scenes](Scenes)
