@@ -26,6 +26,19 @@ local entity = Entity.new(sceneName, name)
 
 ***
 
+## Destroying an entity
+
+You can destroy an entity by calling the `destroy` method directly on the entity variable.
+
+**Example**
+
+```
+player:destroy()
+```
+
+> [!NOTE]
+> This will immediately stop any scripts that are attached to this entity.
+
 ## Props
 
 You can create and manage props within your entities. 
@@ -144,3 +157,4 @@ Within an entity's script file you can retrieve the current entity that it is at
 ```
 spark:entity()
 ```
+
