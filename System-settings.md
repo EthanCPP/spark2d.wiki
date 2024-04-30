@@ -1,3 +1,6 @@
+> [!NOTE]
+> You can create a `config.lua` file in your scripts directory and use any of these variables. You do not need to call `spark:regenerateWindow()` to apply any of these changes as they will be evaluated before the window is created.
+
 # Window settings
 
 > :warning: If you are changing the window settings outside of the config file you must run the `spark:regenerateWindow()` function to apply the changes.
