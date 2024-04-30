@@ -26,3 +26,20 @@ scene:start()
 ```
 
 > :bulb: We can run this function on any scene to switch to that scene.
+
+## Getting a scene
+
+You can retrieve any scene that has been created with
+
+```
+spark:getScene(key)
+```
+
+**Example:**
+
+If you want to switch to a different scene, but you do not already have that scene stored as a variable, you may do the following:
+
+```
+local level2 = scene:getScene("level2")
+level2:start()
+```
