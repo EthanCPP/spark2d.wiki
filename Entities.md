@@ -39,6 +39,8 @@ player:destroy()
 > [!NOTE]
 > This will immediately stop any scripts that are attached to this entity.
 
+***
+
 ## Props
 
 You can create and manage props within your entities. 
