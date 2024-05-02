@@ -115,3 +115,22 @@ Within an entity's script file you can retrieve the current entity that it is at
 spark:entity()
 ```
 
+**
+
+## Physics
+
+### Static
+
+Setting an entity to static will prevent physics (ie gravity) from acting upon that entity. 
+
+```
+entity.static = true
+```
+
+### applyVelocity
+
+You can apply a velocity to an entity.
+
+```
+entity:applyVelocity(x, y)
+```
