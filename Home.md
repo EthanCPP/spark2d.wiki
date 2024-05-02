@@ -12,6 +12,7 @@ Welcome to the spark2d wiki!
 2. [Entities](Entities)
     1. [SpriteComponent](SpriteComponent)
     2. [TextComponent](TextComponent)
+    3. [CircleComponent](CircleComponent)
 
 ### Input
 1. [Keyboard](Keyboard)
