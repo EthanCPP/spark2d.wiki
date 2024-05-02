@@ -1,6 +1,4 @@
-## Sprite components
-
-### addSpriteComponent 
+## addSpriteComponent 
 
 In order to apply a sprite to an entity (and therefore render it to the screen) we must instantiate and attach a `SpriteComponent`. 
 
@@ -17,7 +15,7 @@ Adds a new sprite component to the entity.
 * `String` key (unique identifier)
 * `String` path (to the sprite image relative to the `data/` folder)
 
-### getSpriteComponent
+## getSpriteComponent
 
 You can retrieve a specific sprite component from an entity and modify it directly (or store it for future use)
 
@@ -29,7 +27,7 @@ entity:getSpriteComponent(key)
 
 * `String` key (unique indentifier)
 
-### Transforms
+## Transforms
 
 You can apply local transforms to a sprite component. These will be compounded against the parent entity's transform. You could also refer to these transforms as offsets.
 
