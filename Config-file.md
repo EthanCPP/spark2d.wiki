@@ -16,3 +16,12 @@ spark:preloadTexture(path)
 ```
 
 The above will preload the specified texture file into memory for faster access during your game.
+
+## Physics
+
+### setGravity
+```
+spark:setGravity(x, y)
+```
+
+Sets the gravitational acceleration.
