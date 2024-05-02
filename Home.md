@@ -10,6 +10,8 @@ Welcome to the spark2d wiki!
 ### Rendering
 1. [Scenes](Scenes)
 2. [Entities](Entities)
+    1. [SpriteComponent](SpriteComponent)
+    2. [TextComponent](TextComponent)
 
 ### Input
 1. [Keyboard](Keyboard)
