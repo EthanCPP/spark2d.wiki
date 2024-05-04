@@ -17,6 +17,20 @@ spark:preloadTexture(path)
 
 The above will preload the specified texture file into memory for faster access during your game.
 
+## Fonts
+```
+spark:preloadFont(path)
+```
+
+The above will preload the specified font file into memory for faster access during your game.
+
+## Sounds
+```
+spark:preloadSound(path)
+```
+
+The above will preload the specified sound file into memory for faster access during your game.
+
 ## Physics
 
 ### setGravity
