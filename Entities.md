@@ -121,7 +121,7 @@ spark:entity()
 
 ### Colliders
 
-For an entity to collide with anything we must first set the dimensions of the collider. You can view the collider by enabling [#debug](debug) for the entity.
+For an entity to collide with anything we must first set the dimensions of the collider. You can view the collider by enabling [debug](#debug) for the entity.
 
 ```
 entity:setColliderSize(width, height)
