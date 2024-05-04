@@ -58,6 +58,18 @@ player.props.armour = 100
 
 ***
 
+## Z-Index (Draw order)
+
+By default all entities will have a z-index of 0, this means there's no specific order in which they will be rendered onto the screen. The order in which they are instantiated is ignored by the renderer, so if draw order is of significance then you can edit an entity's `zindex` property accordingly.
+
+```
+player.zindex = 1
+```
+
+Higher `zindex` values will be drawn on top of entities with lower `zindex` values. You can use negative or positive values.
+
+***
+
 ## Transform
 
 You can directly modify an entity's position and rotation.
