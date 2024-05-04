@@ -115,9 +115,25 @@ Within an entity's script file you can retrieve the current entity that it is at
 spark:entity()
 ```
 
-**
+***
 
 ## Physics
+
+### Colliders
+
+For an entity to collide with anything we must first set the dimensions of the collider. You can view the collider by enabling (#Debug)[debug] for the entity.
+
+```
+entity:setColliderSize(width, height)
+```
+
+The above will set the dimensions of the collider object. For a platformer you would usually set this to be the dimensions of the main sprite.
+
+```
+entity:setColliderOffset(x, y)
+```
+
+By default the collider will be set to `(0, 0)` - you can modify this.
 
 ### Static
 
@@ -134,3 +150,61 @@ You can apply a velocity to an entity.
 ```
 entity:applyVelocity(x, y)
 ```
+
+### Velocity
+
+You can modify an entity's velocity properties directly
+
+```
+entity.vx = 0 -- set horizontal velocity to 0
+entity.vy = 0 -- set vertical velocity to 0 
+```
+
+### Debug
+
+You can show an entity's collider by enabling debug
+
+```
+entity.debug = true
+```
+
+### Solid
+
+By default an entity will be solid, this means objects can collide with them. If you set this to false, objects can pass through it, but the collision will still be noted.
+
+```
+entity.solid = false
+```
+
+### checkCollision
+
+You can check if a collision between one entity and another is occurring.
+
+```
+entity:checkCollision(otherEntity)
+```
+
+### checkCollisionKey
+
+If you do not have the other entity's object stored, you can check a collision against a specific key
+
+```
+entity:checkCollisionKey(otherEntityKey)
+```
+
+### getColliders
+
+You can get a table of all the ongoing colliders for an entity.
+
+**Example:**
+
+```
+for key, collider in pairs(entity:getColliders()) do
+  print("entity is colliding with " .. key)
+  
+  if collider.props.isLava then
+    entity.props.dead = true
+  end
+end
+```
+
