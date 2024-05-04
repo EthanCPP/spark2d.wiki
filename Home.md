@@ -14,6 +14,7 @@ Welcome to the spark2d wiki!
     2. [TextComponent](TextComponent)
     3. [CircleComponent](CircleComponent)
     4. [RectangleComponent](RectangleComponent)
+    5. [SoundComponent](SoundComponent)
 
 ### Input
 1. [Keyboard](Keyboard)
