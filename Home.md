@@ -9,7 +9,7 @@ Welcome to the spark2d wiki!
 
 ### Rendering
 1. [Scenes](Scenes)
-2. [Entities](Entities)
+2. [Entities](Entities) and [GUI Entities](Gui-Entities)
     1. [SpriteComponent](SpriteComponent)
     2. [TextComponent](TextComponent)
     3. [CircleComponent](CircleComponent)
