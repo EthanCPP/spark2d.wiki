@@ -16,6 +16,11 @@ Welcome to the spark2d wiki!
     4. [RectangleComponent](RectangleComponent)
     5. [SoundComponent](SoundComponent)
 3. [GUI Entities](Gui-Entities)
+    1. [SpriteComponent](SpriteComponent)
+    2. [TextComponent](TextComponent)
+    3. [CircleComponent](CircleComponent)
+    4. [RectangleComponent](RectangleComponent)
+    5. [SoundComponent](SoundComponent)
 4. [Animations](Animations)
 
 ### Input
