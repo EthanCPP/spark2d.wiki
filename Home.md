@@ -9,13 +9,14 @@ Welcome to the spark2d wiki!
 
 ### Rendering
 1. [Scenes](Scenes)
-2. [Entities](Entities) and [GUI Entities](Gui-Entities)
+2. [Entities](Entities)
     1. [SpriteComponent](SpriteComponent)
     2. [TextComponent](TextComponent)
     3. [CircleComponent](CircleComponent)
     4. [RectangleComponent](RectangleComponent)
     5. [SoundComponent](SoundComponent)
-3. [Animations](Animations)
+3. [GUI Entities](Gui-Entities)
+4. [Animations](Animations)
 
 ### Input
 1. [Keyboard](Keyboard)
