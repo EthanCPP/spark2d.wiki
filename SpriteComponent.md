@@ -77,5 +77,5 @@ local originY = spriteComponent:getOrigin().y
 
 ## Animations
 
-For animations see (the dedicated Animations page)[Animations]
+For animations see [the dedicated Animations page](Animations)
 
