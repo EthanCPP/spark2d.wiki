@@ -7,6 +7,7 @@ Welcome to the spark2d wiki!
 3. [Lifecycle functions](Lifecycle-functions)
 4. [Timekeeping](Timekeeping)
 5. [Packages](Packages)
+6. [Music](Music)
 
 ### Rendering
 1. [Scenes](Scenes)
