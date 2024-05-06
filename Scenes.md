@@ -27,6 +27,8 @@ scene:start()
 
 > :bulb: We can run this function on any scene to switch to that scene.
 
+***
+
 ## Getting a scene
 
 You can retrieve any scene that has been created with
@@ -42,4 +44,20 @@ If you want to switch to a different scene, but you do not already have that sce
 ```
 local level2 = scene:getScene("level2")
 level2:start()
+```
+
+***
+
+## Scene props
+
+You can apply props to scenes and retrieve/modify them at any point during the game. Props can be of the form `bool`, `string`, `number`.
+
+> [!NOTE]
+> Adding tables to props is not yet supported.
+
+```
+local scene = spark:getScene("game")
+scene.props.alive = true
+scene.props.score = 5
+scene.props.state = "Playing"
 ```
