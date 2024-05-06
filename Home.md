@@ -6,6 +6,7 @@ Welcome to the spark2d wiki!
 2. [System settings](System-settings)
 3. [Lifecycle functions](Lifecycle-functions)
 4. [Timekeeping](Timekeeping)
+5. [Packages](Packages)
 
 ### Rendering
 1. [Scenes](Scenes)
